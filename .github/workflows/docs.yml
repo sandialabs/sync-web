@@ -39,6 +39,7 @@ jobs:
           sudo apt-get install -y --no-install-recommends \
             cm-super \
             latexmk \
+            tex-gyre \
             texlive-fonts-recommended \
             texlive-fonts-extra \
             texlive-latex-base \
